@@ -1,5 +1,5 @@
-# ingnorando arquivos
-*.gitignore
+# ingnorando arquivos *.nome da extenção
 
-# ingnorando pastas
-.venve/
+
+# ingnorando pastas 
+venv/
