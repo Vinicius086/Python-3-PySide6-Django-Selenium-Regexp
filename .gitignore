@@ -1,0 +1,5 @@
+# ingnorando arquivos
+*.gitignore
+
+# ingnorando pastas
+.venve/
