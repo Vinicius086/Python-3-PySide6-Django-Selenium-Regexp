@@ -24,5 +24,10 @@ print(*sys.path, sep="\n")
 """
 
 import aula097_m
+from aula097_m import soma,Variavel_modulo
 
 print("Este módulo se chama", __name__)
+# print(aula097_m.Variavel_modulo)
+print(Variavel_modulo)
+print(soma(2, 3))
+print(aula097_m.soma(3, 4))

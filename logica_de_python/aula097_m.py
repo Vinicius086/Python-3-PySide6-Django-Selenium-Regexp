@@ -1,1 +1,4 @@
-print("Este módulo se chama", __name__)
+Variavel_modulo = "Vinicius"
+
+def soma(x, y):
+    return x + y
